@@ -1,0 +1,1 @@
+# Vehicle Detection System\n\nRun `App.java` to detect and save plate.\nRun `SimpleHttpServer.java` to view records at http://localhost:8080/.
